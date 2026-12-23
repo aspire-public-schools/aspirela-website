@@ -104,12 +104,6 @@ section.alt { background: var(--bone); border-top: 1px solid var(--warm-2); bord
 .meta { color: var(--warm-5); font-size: .92rem; margin: 0 0 .6em; }
 .card .links { margin-top: auto; padding-top: 10px; font-size: .95rem; display: flex; gap: 6px 16px; flex-wrap: wrap; }
 
-.chip {
-  display: inline-block; font-family: "Jost", Arial, sans-serif; font-weight: 600; font-size: .78rem;
-  padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; align-self: flex-start;
-}
-.chip.lausd { background: var(--purple); color: #fff; }
-.chip.lacoe { background: var(--teal); color: var(--text); }
 
 .placeholder {
   border: 2px dashed var(--yellow-dark); background: #FFFBEA; border-radius: 8px;
@@ -155,3 +149,23 @@ ul.tidy li { margin-bottom: .45em; }
   .hero { padding: 40px 0; }
   section { padding: 40px 0; }
 }
+
+/* Map */
+.map-figure { margin: 24px 0 0; }
+#school-map { height: 540px; border: 1px solid var(--warm-2); border-radius: var(--radius); background: var(--bone); z-index: 0; }
+.legend { display: flex; gap: 8px 24px; flex-wrap: wrap; margin-top: 10px; font-size: .92rem; color: var(--warm-5); }
+.dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: -1px; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--warm-5); }
+.dot.elem { background: var(--purple); }
+.dot.sec { background: var(--teal-dark); }
+.school-label.leaflet-tooltip {
+  font-family: "DM Sans", Arial, sans-serif; font-size: 13px; line-height: 1.35; color: var(--text);
+  background: #fff; border: 1px solid var(--warm-2); border-radius: 8px; padding: 4px 8px; box-shadow: none;
+}
+.school-label b { font-family: "Jost", Arial, sans-serif; color: var(--purple-dark); }
+.school-label .grades { color: var(--warm-5); white-space: nowrap; }
+@media (max-width: 560px) { #school-map { height: 460px; } .school-label.leaflet-tooltip { font-size: 12px; } }
+.tap-hint { display: none; }
+.school-label-popup .leaflet-popup-content { margin: 8px 12px; font-family: "DM Sans", Arial, sans-serif; font-size: 14px; line-height: 1.4; color: var(--text); }
+.school-label-popup b { font-family: "Jost", Arial, sans-serif; color: var(--purple-dark); }
+.school-label-popup .grades { color: var(--warm-5); }
+@media (max-width: 640px) { .tap-hint { display: inline; } }

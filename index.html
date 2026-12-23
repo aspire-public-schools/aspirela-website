@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -71,90 +72,90 @@
       <h2>Our ten schools</h2>
       <p class="section-intro">Names below are the legal names on file with the California Department of Education (CDE). Each school links to its own page, its CDE record and its public report card information.</p>
 
+      <figure class="map-figure">
+        <div id="school-map" role="img" aria-label="Map of the ten Aspire Los Angeles schools in Huntington Park, South Gate and South Los Angeles. Each school is listed below the map."></div>
+        <figcaption class="legend">
+          <span><i class="dot elem"></i> TK-5 and TK-6 schools</span>
+          <span><i class="dot sec"></i> Grades 6-8 and 6-12 schools</span>
+          <span class="tap-hint">Tap a dot to see the school name.</span>
+        </figcaption>
+        <noscript><p class="meta">The map needs JavaScript. All school addresses are listed below.</p></noscript>
+      </figure>
+
       <div class="cards">
 
         <article class="card">
-          <span class="chip lausd">Authorized by LAUSD</span>
           <h3>Aspire Centennial College Preparatory Academy</h3>
           <p class="meta">Grades 6-8 &middot; Huntington Park</p>
           <p class="meta">2079 Saturn Ave., Huntington Park, CA 90255<br>(323) 826-9616<br>CDS 19-64733-0126797</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-centennial-college-preparatory-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330126797">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-centennial-college-preparatory-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330126797">CDE record</a><a href="https://www.lausd.org/Page/1826">Authorized by LAUSD</a></div>
         </article>
 
         <article class="card">
-          <span class="chip lausd">Authorized by LAUSD</span>
           <h3>Aspire Firestone Academy Charter</h3>
           <p class="meta">Grades TK-5 &middot; South Gate</p>
           <p class="meta">8929 Kauffman Ave., South Gate, CA 90280<br>(323) 249-5740<br>CDS 19-64733-0122622</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-firestone-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330122622">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-firestone-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330122622">CDE record</a><a href="https://www.lausd.org/Page/1826">Authorized by LAUSD</a></div>
         </article>
 
         <article class="card">
-          <span class="chip lausd">Authorized by LAUSD</span>
           <h3>Aspire Gateway Academy Charter</h3>
           <p class="meta">Grades TK-5 &middot; South Gate</p>
           <p class="meta">8929 Kauffman Ave., South Gate, CA 90280<br>(323) 249-5740<br>CDS 19-64733-0122614</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-gateway-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330122614">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-gateway-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330122614">CDE record</a><a href="https://www.lausd.org/Page/1826">Authorized by LAUSD</a></div>
         </article>
 
         <article class="card">
-          <span class="chip lausd">Authorized by LAUSD</span>
           <h3>Aspire Inskeep Academy Charter</h3>
           <p class="meta">Grades TK-6 &middot; Los Angeles</p>
           <p class="meta">123 West 59th St., Los Angeles, CA 90003<br>(323) 235-8400<br>CDS 19-64733-0124800</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-inskeep-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330124800">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-inskeep-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330124800">CDE record</a><a href="https://www.lausd.org/Page/1826">Authorized by LAUSD</a></div>
         </article>
 
         <article class="card">
-          <span class="chip lausd">Authorized by LAUSD</span>
           <h3>Aspire Juanita Tate Academy Charter</h3>
           <p class="meta">Grades TK-6 &middot; Los Angeles</p>
           <p class="meta">123 West 59th St., Los Angeles, CA 90003<br>(323) 235-8400<br>CDS 19-64733-0124792</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-tate-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330124792">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-tate-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330124792">CDE record</a><a href="https://www.lausd.org/Page/1826">Authorized by LAUSD</a></div>
         </article>
 
         <article class="card">
-          <span class="chip lausd">Authorized by LAUSD</span>
           <h3>Aspire Junior Collegiate Academy</h3>
           <p class="meta">Grades TK-5 &middot; Huntington Park</p>
           <p class="meta">6724 South Alameda St., Huntington Park, CA 90255<br>(323) 583-5421<br>CDS 19-64733-0114884</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-junior-collegiate-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330114884">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-junior-collegiate-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330114884">CDE record</a><a href="https://www.lausd.org/Page/1826">Authorized by LAUSD</a></div>
         </article>
 
         <article class="card">
-          <span class="chip lausd">Authorized by LAUSD</span>
           <h3>Aspire Pacific Academy</h3>
           <p class="meta">Grades 6-12 &middot; Huntington Park</p>
           <p class="meta">2565 58th St., Huntington Park, CA 90255<br>(323) 589-2800<br>CDS 19-64733-0122721</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-pacific-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330122721">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-pacific-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330122721">CDE record</a><a href="https://www.lausd.org/Page/1826">Authorized by LAUSD</a></div>
         </article>
 
         <article class="card">
-          <span class="chip lausd">Authorized by LAUSD</span>
           <h3>Aspire Titan Academy</h3>
           <p class="meta">Grades TK-5 &middot; Huntington Park</p>
           <p class="meta">6720 South Alameda St., Huntington Park, CA 90255<br>(323) 583-5421<br>CDS 19-64733-0120477</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-titan-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330120477">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-titan-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19647330120477">CDE record</a><a href="https://www.lausd.org/Page/1826">Authorized by LAUSD</a></div>
         </article>
 
         <article class="card">
-          <span class="chip lacoe">Authorized by LACOE</span>
           <h3>Aspire Antonio Maria Lugo Academy</h3>
           <p class="meta">Grades TK-5 &middot; Huntington Park</p>
           <p class="meta">6100 Carmelita Ave., Huntington Park, CA 90255<br>(323) 585-1153<br>CDS 19-10199-0109660</p>
           <p class="placeholder"><b>Placeholder:</b> current LACOE charter approval (term and date)</p>
           <p class="placeholder"><b>Placeholder:</b> LACOE approval of the move to Aspire Los Angeles (date)</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-antonio-maria-lugo-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19101990109660">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-antonio-maria-lugo-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19101990109660">CDE record</a><a href="https://www.lacoe.edu/services/charter-schools/school-lists">Authorized by LACOE</a></div>
         </article>
 
         <article class="card">
-          <span class="chip lacoe">Authorized by LACOE</span>
           <h3>Aspire Ollin University Preparatory Academy</h3>
           <p class="meta">Grades 6-12 &middot; Huntington Park</p>
           <p class="meta">2540 East 58th St., Huntington Park, CA 90255<br>(323) 277-2901<br>CDS 19-10199-0112128</p>
           <p class="placeholder"><b>Placeholder:</b> current LACOE charter approval (term and date)</p>
           <p class="placeholder"><b>Placeholder:</b> LACOE approval of the move to Aspire Los Angeles (date)</p>
-          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-ollin-university-preparatory-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19101990112128">CDE record</a></div>
+          <div class="links"><a href="https://aspirepublicschools.org/locations/los-angeles/aspire-ollin-university-preparatory-academy/">School page</a><a href="https://www.cde.ca.gov/sdprofile/details.aspx?cds=19101990112128">CDE record</a><a href="https://www.lacoe.edu/services/charter-schools/school-lists">Authorized by LACOE</a></div>
         </article>
 
       </div>
@@ -307,5 +308,7 @@
     <p class="fine">Aspire schools do not discriminate on the basis of race, color, national origin, sex, disability, age or any other protected characteristic. School information is drawn from the California Department of Education and LAUSD public records.</p>
   </div>
 </footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="map.js"></script>
 </body>
 </html>
