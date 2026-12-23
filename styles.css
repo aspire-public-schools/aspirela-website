@@ -187,6 +187,6 @@ ul.tidy li { margin-bottom: .45em; }
 .approval-wrap { padding: 0 0 40px; }
 .approval { margin: 0; padding-top: 16px; border-top: 1px solid var(--warm-2); font-size: .85rem; line-height: 1.5; color: var(--warm-5); max-width: 62rem; }
 .approval a { color: var(--warm-5); }
-.school-list .map-link { display: inline-flex; vertical-align: -3px; margin-left: 2px; padding: 2px; border-radius: 4px; color: var(--purple); }
-.school-list .map-link:hover { color: var(--purple-dark); background: var(--warm-1); }
+.map-link { display: inline-flex; vertical-align: -3px; margin-left: 2px; padding: 2px; border-radius: 4px; color: var(--purple); }
+.map-link:hover { color: var(--purple-dark); background: var(--warm-1); }
 .school-list .cds a { text-decoration-style: dotted; }
