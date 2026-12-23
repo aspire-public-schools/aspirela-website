@@ -177,6 +177,13 @@ ul.tidy li { margin-bottom: .45em; }
 .school-list li { display: flex; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; align-items: baseline; padding: 14px 18px; background: var(--white); border-top: 1px solid var(--warm-2); }
 .school-list li:first-child { border-top: 0; }
 .school-list li:nth-child(even) { background: var(--bone); }
-.school-list a { font-family: "Jost", Arial, sans-serif; font-weight: 600; font-size: 1.1rem; }
-.school-list span { color: var(--warm-5); font-size: .95rem; white-space: nowrap; }
+.school-list a.name { font-family: "Jost", Arial, sans-serif; font-weight: 600; font-size: 1.1rem; }
+.school-list .grades { color: var(--warm-5); font-size: .95rem; white-space: nowrap; }
 .simple .site-footer p { margin: 0 0 .8em; }
+.simple .intro { max-width: 46rem; margin-bottom: .8em; }
+.school-list .sch { display: flex; flex-direction: column; gap: 2px; }
+.school-list .sch span { display: block; font-size: .93rem; }
+.school-list .cds, .school-list .cds a { color: var(--warm-5); }
+.approval-wrap { padding: 0 0 40px; }
+.approval { margin: 0; padding-top: 16px; border-top: 1px solid var(--warm-2); font-size: .85rem; line-height: 1.5; color: var(--warm-5); max-width: 62rem; }
+.approval a { color: var(--warm-5); }
