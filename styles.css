@@ -171,3 +171,12 @@ ul.tidy li { margin-bottom: .45em; }
 @media (max-width: 640px) { .tap-hint { display: inline; } }
 .notice { max-width: 62rem; }
 .notice p { margin: 0 0 .8em; }
+
+/* Simple home page */
+.school-list { list-style: none; margin: 24px 0 0; padding: 0; border: 1px solid var(--warm-2); border-radius: var(--radius); overflow: hidden; }
+.school-list li { display: flex; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; align-items: baseline; padding: 14px 18px; background: var(--white); border-top: 1px solid var(--warm-2); }
+.school-list li:first-child { border-top: 0; }
+.school-list li:nth-child(even) { background: var(--bone); }
+.school-list a { font-family: "Jost", Arial, sans-serif; font-weight: 600; font-size: 1.1rem; }
+.school-list span { color: var(--warm-5); font-size: .95rem; white-space: nowrap; }
+.simple .site-footer p { margin: 0 0 .8em; }
