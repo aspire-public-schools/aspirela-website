@@ -169,3 +169,5 @@ ul.tidy li { margin-bottom: .45em; }
 .school-label-popup b { font-family: "Jost", Arial, sans-serif; color: var(--purple-dark); }
 .school-label-popup .grades { color: var(--warm-5); }
 @media (max-width: 640px) { .tap-hint { display: inline; } }
+.notice { max-width: 62rem; }
+.notice p { margin: 0 0 .8em; }
